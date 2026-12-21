@@ -1,4 +1,4 @@
-KIND=web
-APP=/tmp/cap/_dd/Build/Products/Release-iphoneos/App.app
-BUNDLE=com.ipaforge.ipabuildapp
-SIZE=844K
+KIND=flutter
+APP=/Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/build/ios/iphoneos/Runner.app
+BUNDLE=com.zaka.agenti
+SIZE=6.9M
