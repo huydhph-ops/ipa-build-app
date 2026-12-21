@@ -1,0 +1,4 @@
+KIND=web
+APP=/tmp/cap/_dd/Build/Products/Release-iphoneos/App.app
+BUNDLE=com.ipaforge.ipabuildapp
+SIZE=844K
