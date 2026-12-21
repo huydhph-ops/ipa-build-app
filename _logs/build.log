@@ -1,6 +1,6 @@
 
 == [1/6] GIAI NEN SOURCE
-   zip: source.zip ( 64K)
+   zip: source.zip ( 76K)
 
 == [2/6] NHAN DIEN PROJECT
 ----- cay thu muc (3 cap) -----
@@ -25,6 +25,7 @@
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/app_settings.dart
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/shortcut_runner.dart
+/Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/agent_skills.dart
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/main.dart
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/settings_page.dart
 /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/lib/chat_client.dart
@@ -35,7 +36,7 @@
 == [3/6] FLUTTER
    ten package: agenti
 Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
-Framework • revision 493b58a7f9 (10 days ago) • 2026-12-10 11:52:49 -0800
+Framework • revision 493b58a7f9 (11 days ago) • 2026-12-10 11:52:49 -0800
 Resolving dependencies...
 Downloading packages...
 + args 2.7.0
@@ -179,24 +180,24 @@ DONE
 Warning: Building for device with codesigning disabled. You will have to manually codesign before deploying to device.
 Building com.zaka.agenti for device (ios-release)...
 Running Xcode build...                                          
-Xcode build done.                                           77.5s
-✓ Built build/ios/iphoneos/Runner.app (17.1MB)
+Xcode build done.                                           55.6s
+✓ Built build/ios/iphoneos/Runner.app (17.2MB)
 
 == [5/6] DONG GOI IPA
    app: /Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/build/ios/iphoneos/Runner.app
    bundle id: com.zaka.agenti
--rw-r--r--  1 runner  staff   6.9M Dec 21 04:01 /Users/runner/work/ipa-build-app/ipa-build-app/App.ipa
+-rw-r--r--  1 runner  staff   6.9M Dec 21 11:48 /Users/runner/work/ipa-build-app/ipa-build-app/App.ipa
 Archive:  /Users/runner/work/ipa-build-app/ipa-build-app/App.ipa
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  12-21-2026 04:01   Payload/
-        0  12-21-2026 04:01   Payload/Runner.app/
-      987  12-21-2026 04:01   Payload/Runner.app/AppIcon60x60@2x.png
-   446816  12-21-2026 04:01   Payload/Runner.app/Runner
-        0  12-21-2026 04:01   Payload/Runner.app/Base.lproj/
-        0  12-21-2026 04:01   Payload/Runner.app/Base.lproj/Main.storyboardc/
-      951  12-21-2026 04:01   Payload/Runner.app/Base.lproj/Main.storyboardc/UIViewController-BYZ-38-t0r.nib
-     1835  12-21-2026 04:01   Payload/Runner.app/Base.lproj/Main.storyboardc/BYZ-38-t0r-view-8bC-Xf-vdC.nib
-      258  12-21-2026 04:01   Payload/Runner.app/Base.lproj/Main.storyboardc/Info.plist
+        0  12-21-2026 11:48   Payload/
+        0  12-21-2026 11:48   Payload/Runner.app/
+      987  12-21-2026 11:48   Payload/Runner.app/AppIcon60x60@2x.png
+   446816  12-21-2026 11:48   Payload/Runner.app/Runner
+        0  12-21-2026 11:48   Payload/Runner.app/Base.lproj/
+        0  12-21-2026 11:48   Payload/Runner.app/Base.lproj/Main.storyboardc/
+      951  12-21-2026 11:48   Payload/Runner.app/Base.lproj/Main.storyboardc/UIViewController-BYZ-38-t0r.nib
+     1835  12-21-2026 11:48   Payload/Runner.app/Base.lproj/Main.storyboardc/BYZ-38-t0r-view-8bC-Xf-vdC.nib
+      258  12-21-2026 11:48   Payload/Runner.app/Base.lproj/Main.storyboardc/Info.plist
 
 == [6/6] XONG - App.ipa da san sang
