@@ -20,6 +20,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
       - name: Build IPA
         id: build
         continue-on-error: true
@@ -174,6 +180,10 @@ jobs:
             if [ ! -d ios ]; then
               note "chua co thu muc ios -> tu tao"
               run_capture flutter create --platforms=ios --org com.ipaforge --project-name "$NAME" .; [ "$RC" -eq 0 ] || die "flutter create ios that bai."
+            fi
+            if [ -f tools/prepare_ios.py ]; then
+              note "patch Info.plist + bundle id"
+              run_capture python3 tools/prepare_ios.py; [ "$RC" -eq 0 ] || note "prepare_ios.py loi - van thu build tiep"
             fi
             run_capture flutter build ios --release --no-codesign
             if [ "$RC" -ne 0 ]; then
