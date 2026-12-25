@@ -1,4 +1,4 @@
 KIND=xcodeproj
 APP=/Users/runner/work/ipa-build-app/ipa-build-app/_dd/Build/Products/Release-iphoneos/AGYFake.app
 BUNDLE=com.huydhph.agyfake
-SIZE=476K
+SIZE=524K
