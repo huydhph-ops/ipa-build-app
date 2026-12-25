@@ -1,4 +1,4 @@
-KIND=flutter
-APP=/Users/runner/work/ipa-build-app/ipa-build-app/_src/agenti/build/ios/iphoneos/Runner.app
-BUNDLE=com.zaka.agenti
-SIZE=6.9M
+KIND=xcodeproj
+APP=/Users/runner/work/ipa-build-app/ipa-build-app/_dd/Build/Products/Release-iphoneos/AGYFake.app
+BUNDLE=com.huydhph.agyfake
+SIZE=476K
